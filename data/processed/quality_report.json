@@ -1,0 +1,552 @@
+{
+  "source_file": "train.parquet",
+  "source_sha256": "ba5990ba9f1403bcd756c175e3b233552d3e9500a6cf98aacfa4c3be415929db",
+  "source_rows": 100009,
+  "source_columns": [
+    "posting_id",
+    "posted_date",
+    "title",
+    "company",
+    "role",
+    "seniority",
+    "category",
+    "city",
+    "region",
+    "country",
+    "remote",
+    "experience_years",
+    "education",
+    "skills",
+    "salary_annual_usd",
+    "company_domain",
+    "fliar_profile_url"
+  ],
+  "source_dtypes": {
+    "posting_id": "str",
+    "posted_date": "str",
+    "title": "str",
+    "company": "str",
+    "role": "str",
+    "seniority": "str",
+    "category": "str",
+    "city": "str",
+    "region": "str",
+    "country": "str",
+    "remote": "str",
+    "experience_years": "Int64",
+    "education": "str",
+    "skills": "str",
+    "salary_annual_usd": "Int64",
+    "company_domain": "str",
+    "fliar_profile_url": "str"
+  },
+  "country_rows": {
+    "US": 80015,
+    "IN": 19994
+  },
+  "source_missingness": {
+    "role": {
+      "null": 0,
+      "blank": 27589,
+      "total_missing": 27589
+    },
+    "seniority": {
+      "null": 0,
+      "blank": 55464,
+      "total_missing": 55464
+    },
+    "category": {
+      "null": 0,
+      "blank": 67203,
+      "total_missing": 67203
+    },
+    "city": {
+      "null": 0,
+      "blank": 3309,
+      "total_missing": 3309
+    },
+    "region": {
+      "null": 0,
+      "blank": 5429,
+      "total_missing": 5429
+    },
+    "remote": {
+      "null": 0,
+      "blank": 36438,
+      "total_missing": 36438
+    },
+    "experience_years": {
+      "null": 78013,
+      "blank": 0,
+      "total_missing": 78013
+    },
+    "education": {
+      "null": 0,
+      "blank": 92175,
+      "total_missing": 92175
+    },
+    "skills": {
+      "null": 0,
+      "blank": 71942,
+      "total_missing": 71942
+    },
+    "salary_annual_usd": {
+      "null": 85190,
+      "blank": 0,
+      "total_missing": 85190
+    },
+    "company_domain": {
+      "null": 0,
+      "blank": 71405,
+      "total_missing": 71405
+    },
+    "fliar_profile_url": {
+      "null": 0,
+      "blank": 71628,
+      "total_missing": 71628
+    }
+  },
+  "duplicate_checks": {
+    "exact_duplicate_rows": 0,
+    "repeated_posting_id_rows": 1678,
+    "repeated_posting_id_groups": 831,
+    "repeated_company_title_month_rows": 2,
+    "repeated_company_title_month_groups": 1
+  },
+  "india_rows": 19994,
+  "india_date_range": {
+    "min": "2026-01-02",
+    "max": "2026-06-30"
+  },
+  "india_monthly_rows": {
+    "2026-06": 10510,
+    "2026-05": 4630,
+    "2026-04": 3033,
+    "2026-03": 1220,
+    "2026-02": 563,
+    "2026-01": 38
+  },
+  "india_missingness": {
+    "role": {
+      "null": 6866,
+      "blank": 0,
+      "total_missing": 6866
+    },
+    "seniority": {
+      "null": 8553,
+      "blank": 0,
+      "total_missing": 8553
+    },
+    "category": {
+      "null": 3974,
+      "blank": 0,
+      "total_missing": 3974
+    },
+    "city": {
+      "null": 2958,
+      "blank": 0,
+      "total_missing": 2958
+    },
+    "region": {
+      "null": 5347,
+      "blank": 0,
+      "total_missing": 5347
+    },
+    "remote": {
+      "null": 19788,
+      "blank": 0,
+      "total_missing": 19788
+    },
+    "experience_years": {
+      "null": 3991,
+      "blank": 0,
+      "total_missing": 3991
+    },
+    "education": {
+      "null": 19928,
+      "blank": 0,
+      "total_missing": 19928
+    },
+    "skills": {
+      "null": 604,
+      "blank": 0,
+      "total_missing": 604
+    },
+    "salary_annual_usd": {
+      "null": 18938,
+      "blank": 0,
+      "total_missing": 18938
+    },
+    "company_domain": {
+      "null": 17394,
+      "blank": 0,
+      "total_missing": 17394
+    },
+    "fliar_profile_url": {
+      "null": 17396,
+      "blank": 0,
+      "total_missing": 17396
+    },
+    "city_key": {
+      "null": 2958,
+      "blank": 0,
+      "total_missing": 2958
+    },
+    "region_key": {
+      "null": 5347,
+      "blank": 0,
+      "total_missing": 5347
+    }
+  },
+  "india_salary": {
+    "disclosed_rows": 1056,
+    "missing_rows": 18938,
+    "zero_rows": 0,
+    "median_annual_usd": 7770.0
+  },
+  "india_experience": {
+    "recorded_rows": 16003,
+    "missing_rows": 3991,
+    "zero_rows": 0,
+    "median_years": 5.0
+  },
+  "india_top_categories": [
+    {
+      "value": "Software & IT",
+      "rows": 6794
+    },
+    {
+      "value": "<MISSING>",
+      "rows": 3974
+    },
+    {
+      "value": "Banking & Financial Services",
+      "rows": 887
+    },
+    {
+      "value": "Sales",
+      "rows": 636
+    },
+    {
+      "value": "Healthcare",
+      "rows": 459
+    },
+    {
+      "value": "Marketing",
+      "rows": 407
+    },
+    {
+      "value": "Education & Library",
+      "rows": 339
+    },
+    {
+      "value": "Engineering",
+      "rows": 317
+    },
+    {
+      "value": "Human Resources",
+      "rows": 171
+    },
+    {
+      "value": "Manufacturing",
+      "rows": 123
+    },
+    {
+      "value": "Retail & E-commerce",
+      "rows": 112
+    },
+    {
+      "value": "Data & AI",
+      "rows": 112
+    },
+    {
+      "value": "Aerospace",
+      "rows": 103
+    },
+    {
+      "value": "Real Estate",
+      "rows": 78
+    },
+    {
+      "value": "Business & Financial Operations",
+      "rows": 70
+    },
+    {
+      "value": "Consulting",
+      "rows": 52
+    },
+    {
+      "value": "Transportation",
+      "rows": 49
+    },
+    {
+      "value": "Automotive",
+      "rows": 47
+    },
+    {
+      "value": "Food Preparation & Serving",
+      "rows": 47
+    },
+    {
+      "value": "Customer Service",
+      "rows": 44
+    }
+  ],
+  "india_top_roles": [
+    {
+      "value": "<MISSING>",
+      "rows": 6866
+    },
+    {
+      "value": "software-eng",
+      "rows": 2593
+    },
+    {
+      "value": "sales",
+      "rows": 2135
+    },
+    {
+      "value": "finance",
+      "rows": 1220
+    },
+    {
+      "value": "data",
+      "rows": 987
+    },
+    {
+      "value": "marketing",
+      "rows": 891
+    },
+    {
+      "value": "design",
+      "rows": 883
+    },
+    {
+      "value": "product",
+      "rows": 524
+    },
+    {
+      "value": "hr",
+      "rows": 441
+    },
+    {
+      "value": "healthcare",
+      "rows": 437
+    },
+    {
+      "value": "operations",
+      "rows": 404
+    },
+    {
+      "value": "manufacturing",
+      "rows": 338
+    },
+    {
+      "value": "devops-cloud",
+      "rows": 330
+    },
+    {
+      "value": "admin",
+      "rows": 317
+    },
+    {
+      "value": "customer-service",
+      "rows": 309
+    },
+    {
+      "value": "education",
+      "rows": 274
+    },
+    {
+      "value": "logistics",
+      "rows": 234
+    },
+    {
+      "value": "legal",
+      "rows": 202
+    },
+    {
+      "value": "it-support",
+      "rows": 190
+    },
+    {
+      "value": "science-research",
+      "rows": 128
+    }
+  ],
+  "india_top_cities": [
+    {
+      "value": "Bengaluru",
+      "rows": 4740
+    },
+    {
+      "value": "<MISSING>",
+      "rows": 2958
+    },
+    {
+      "value": "Hyderabad",
+      "rows": 2074
+    },
+    {
+      "value": "Pune",
+      "rows": 1483
+    },
+    {
+      "value": "Gurugram",
+      "rows": 1155
+    },
+    {
+      "value": "Chennai",
+      "rows": 1146
+    },
+    {
+      "value": "Mumbai",
+      "rows": 1146
+    },
+    {
+      "value": "Delhi",
+      "rows": 1063
+    },
+    {
+      "value": "Noida",
+      "rows": 944
+    },
+    {
+      "value": "Ahmedabad",
+      "rows": 327
+    },
+    {
+      "value": "Kolkata",
+      "rows": 235
+    },
+    {
+      "value": "Mumbai City",
+      "rows": 199
+    },
+    {
+      "value": "Navi Mumbai",
+      "rows": 154
+    },
+    {
+      "value": "Jaipur",
+      "rows": 148
+    },
+    {
+      "value": "Coimbatore",
+      "rows": 142
+    },
+    {
+      "value": "Indore",
+      "rows": 129
+    },
+    {
+      "value": "Anywhere In India",
+      "rows": 129
+    },
+    {
+      "value": "Thane",
+      "rows": 125
+    },
+    {
+      "value": "Delhi Ncr",
+      "rows": 109
+    },
+    {
+      "value": "Vadodara",
+      "rows": 68
+    }
+  ],
+  "india_top_skills_by_job_count": [
+    {
+      "skill": "python",
+      "jobs": 2204
+    },
+    {
+      "skill": "sql",
+      "jobs": 1520
+    },
+    {
+      "skill": "aws",
+      "jobs": 1078
+    },
+    {
+      "skill": "java",
+      "jobs": 1005
+    },
+    {
+      "skill": "javascript",
+      "jobs": 894
+    },
+    {
+      "skill": "communication skills",
+      "jobs": 815
+    },
+    {
+      "skill": "excel",
+      "jobs": 799
+    },
+    {
+      "skill": "sales",
+      "jobs": 705
+    },
+    {
+      "skill": "azure",
+      "jobs": 696
+    },
+    {
+      "skill": "project management",
+      "jobs": 661
+    },
+    {
+      "skill": "git",
+      "jobs": 648
+    },
+    {
+      "skill": "kubernetes",
+      "jobs": 631
+    },
+    {
+      "skill": "analytical skills",
+      "jobs": 601
+    },
+    {
+      "skill": "docker",
+      "jobs": 588
+    },
+    {
+      "skill": "communication",
+      "jobs": 581
+    },
+    {
+      "skill": "data analysis",
+      "jobs": 530
+    },
+    {
+      "skill": "stakeholder management",
+      "jobs": 492
+    },
+    {
+      "skill": "power bi",
+      "jobs": 447
+    },
+    {
+      "skill": "machine learning",
+      "jobs": 436
+    },
+    {
+      "skill": "typescript",
+      "jobs": 393
+    }
+  ],
+  "india_skill_rows": 167736,
+  "distinct_normalized_skills": 42515,
+  "processing_notes": [
+    "Raw source rows are not modified.",
+    "Processed rows include only country code IN.",
+    "Empty text values are null in the processed output.",
+    "Salary values remain annualized USD; no currency conversion is applied.",
+    "Location and title keys normalize whitespace and case only; no aliases are merged.",
+    "Skill tags are split on pipes, trimmed, case-folded, and deduplicated per source row.",
+    "source_row_number refers to row order in this exact source file."
+  ]
+}

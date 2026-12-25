@@ -1,0 +1,154 @@
+// FactJobs is public.vw_india_it_jobs.
+// BridgeJobSkills is public.vw_india_it_job_skills.
+// DimSkill is public.vw_india_it_skills.
+
+Total IT Postings =
+COUNTROWS ( FactJobs )
+
+Unique Companies =
+DISTINCTCOUNT ( FactJobs[company_id] )
+
+Cities With Listed City =
+CALCULATE (
+    DISTINCTCOUNT ( FactJobs[location_id] ),
+    FILTER (
+        FactJobs,
+        NOT ISBLANK ( FactJobs[city_key] )
+            && FactJobs[city_key] <> ""
+    )
+)
+
+Disclosed Salary Postings =
+CALCULATE (
+    [Total IT Postings],
+    FILTER (
+        FactJobs,
+        NOT ( ISBLANK ( FactJobs[annual_salary_usd] ) )
+    )
+)
+
+Salary Disclosure % =
+DIVIDE ( [Disclosed Salary Postings], [Total IT Postings] )
+
+Salary-Eligible Postings =
+CALCULATE (
+    [Total IT Postings],
+    FactJobs[salary_in_source_bounds] = TRUE ()
+)
+
+Median Annual Salary (USD) =
+CALCULATE (
+    MEDIAN ( FactJobs[annual_salary_usd] ),
+    FactJobs[salary_in_source_bounds] = TRUE ()
+)
+
+P25 Annual Salary (USD) =
+PERCENTILEX.INC (
+    FILTER (
+        FactJobs,
+        FactJobs[salary_in_source_bounds] = TRUE ()
+    ),
+    FactJobs[annual_salary_usd],
+    0.25
+)
+
+P75 Annual Salary (USD) =
+PERCENTILEX.INC (
+    FILTER (
+        FactJobs,
+        FactJobs[salary_in_source_bounds] = TRUE ()
+    ),
+    FactJobs[annual_salary_usd],
+    0.75
+)
+
+Remote Postings =
+CALCULATE (
+    [Total IT Postings],
+    FactJobs[work_mode] = "remote"
+)
+
+Remote % of All Postings =
+DIVIDE ( [Remote Postings], [Total IT Postings] )
+
+Work Mode Unspecified Postings =
+CALCULATE (
+    [Total IT Postings],
+    FILTER (
+        FactJobs,
+        ISBLANK ( FactJobs[work_mode] )
+    )
+)
+
+Entry or Intern Postings =
+CALCULATE (
+    [Total IT Postings],
+    FactJobs[seniority] IN { "entry", "intern" }
+)
+
+Entry or Intern % of All Postings =
+DIVIDE ( [Entry or Intern Postings], [Total IT Postings] )
+
+Postings With Experience Listed =
+CALCULATE (
+    [Total IT Postings],
+    FILTER (
+        FactJobs,
+        NOT ( ISBLANK ( FactJobs[experience_years] ) )
+    )
+)
+
+Median Minimum Experience (Years) =
+MEDIAN ( FactJobs[experience_years] )
+
+Jobs With Skill =
+DISTINCTCOUNT ( BridgeJobSkills[job_id] )
+
+Skill Share of IT Postings =
+DIVIDE ( [Jobs With Skill], [Total IT Postings] )
+
+Median Salary for Selected Skill (USD) =
+VAR SkillIsFiltered =
+    ISFILTERED ( DimSkill[skill_id] )
+VAR JobsWithSelectedSkill =
+    VALUES ( BridgeJobSkills[job_id] )
+RETURN
+    IF (
+        SkillIsFiltered,
+        CALCULATE (
+            [Median Annual Salary (USD)],
+            TREATAS ( JobsWithSelectedSkill, FactJobs[job_id] )
+        )
+    )
+
+Job Has Selected Skill =
+VAR CurrentJobId =
+    SELECTEDVALUE ( FactJobs[job_id] )
+VAR MatchingSkillRows =
+    CALCULATE (
+        COUNTROWS ( BridgeJobSkills ),
+        BridgeJobSkills[job_id] = CurrentJobId
+    )
+RETURN
+    IF (
+        NOT ISFILTERED ( DimSkill[skill_id] )
+            || MatchingSkillRows > 0,
+        1,
+        0
+    )
+
+DimDate =
+VAR FirstDate =
+    MINX ( ALL ( FactJobs ), FactJobs[posted_date] )
+VAR LastDate =
+    MAXX ( ALL ( FactJobs ), FactJobs[posted_date] )
+RETURN
+    ADDCOLUMNS (
+        CALENDAR ( FirstDate, LastDate ),
+        "Year", YEAR ( [Date] ),
+        "Month Number", MONTH ( [Date] ),
+        "Month", FORMAT ( [Date], "MMM" ),
+        "Year Month", FORMAT ( [Date], "yyyy-MM" ),
+        "Year Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+        "Quarter", "Q" & INT ( ( MONTH ( [Date] ) + 2 ) / 3 )
+    )

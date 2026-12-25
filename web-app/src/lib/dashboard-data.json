@@ -1,0 +1,1216 @@
+{
+  "source": {
+    "name": "Fliar Research Job Postings 2026",
+    "url": "https://huggingface.co/datasets/fliarbi/job-postings-2026",
+    "license": "CC BY-NC 4.0",
+    "sourceRows": 100009,
+    "indiaRows": 19994,
+    "sample": true,
+    "sourceHash": "ba5990ba9f1403bcd756c175e3b233552d3e9500a6cf98aacfa4c3be415929db",
+    "lastPostedDate": "2026-06-30",
+    "coverageStart": "2026-01-02",
+    "coverageEnd": "2026-06-30"
+  },
+  "scope": {
+    "totalPostings": 8936,
+    "companyCount": 2637,
+    "cityLocationCount": 177,
+    "disclosedSalaryCount": 185,
+    "salaryEligibleCount": 185,
+    "salaryOutOfBoundsCount": 0,
+    "medianAnnualSalaryUsd": 18000.0,
+    "remoteCount": 79,
+    "hybridCount": 10,
+    "onsiteCount": 0,
+    "unknownWorkModeCount": 8847,
+    "entryOrInternCount": 581,
+    "experienceMissingCount": 1060,
+    "salaryDisclosurePercent": 2.07,
+    "remotePercentOfAllPostings": 0.88,
+    "entryOrInternPercentOfAllPostings": 6.5
+  },
+  "monthlyPostings": [
+    {
+      "month": "2026-01",
+      "count": 7
+    },
+    {
+      "month": "2026-02",
+      "count": 189
+    },
+    {
+      "month": "2026-03",
+      "count": 383
+    },
+    {
+      "month": "2026-04",
+      "count": 728
+    },
+    {
+      "month": "2026-05",
+      "count": 1795
+    },
+    {
+      "month": "2026-06",
+      "count": 5834
+    }
+  ],
+  "topSkills": [
+    {
+      "label": "python",
+      "count": 1681
+    },
+    {
+      "label": "sql",
+      "count": 1142
+    },
+    {
+      "label": "aws",
+      "count": 873
+    },
+    {
+      "label": "java",
+      "count": 830
+    },
+    {
+      "label": "javascript",
+      "count": 804
+    },
+    {
+      "label": "communication skills",
+      "count": 735
+    },
+    {
+      "label": "git",
+      "count": 589
+    },
+    {
+      "label": "azure",
+      "count": 554
+    },
+    {
+      "label": "kubernetes",
+      "count": 533
+    },
+    {
+      "label": "docker",
+      "count": 514
+    },
+    {
+      "label": "analytical skills",
+      "count": 487
+    },
+    {
+      "label": "communication",
+      "count": 434
+    }
+  ],
+  "topCities": [
+    {
+      "label": "Bengaluru",
+      "count": 1691
+    },
+    {
+      "label": "Hyderabad",
+      "count": 1053
+    },
+    {
+      "label": "Pune",
+      "count": 819
+    },
+    {
+      "label": "Chennai",
+      "count": 628
+    },
+    {
+      "label": "Delhi",
+      "count": 551
+    },
+    {
+      "label": "Noida",
+      "count": 528
+    },
+    {
+      "label": "Gurugram",
+      "count": 485
+    },
+    {
+      "label": "Mumbai",
+      "count": 136
+    }
+  ],
+  "topRoles": [
+    {
+      "label": "software-eng",
+      "count": 2593
+    },
+    {
+      "label": "Unclassified",
+      "count": 2012
+    },
+    {
+      "label": "data",
+      "count": 987
+    },
+    {
+      "label": "sales",
+      "count": 659
+    },
+    {
+      "label": "finance",
+      "count": 444
+    },
+    {
+      "label": "design",
+      "count": 333
+    },
+    {
+      "label": "devops-cloud",
+      "count": 330
+    }
+  ],
+  "salaryByRole": [
+    {
+      "label": "Software engineering",
+      "count": 117,
+      "medianAnnualSalaryUsd": 18000
+    },
+    {
+      "label": "Data",
+      "count": 34,
+      "medianAnnualSalaryUsd": 23550
+    },
+    {
+      "label": "DevOps & cloud",
+      "count": 14,
+      "medianAnnualSalaryUsd": 36000
+    },
+    {
+      "label": "IT support",
+      "count": 13,
+      "medianAnnualSalaryUsd": 4200
+    },
+    {
+      "label": "Security",
+      "count": 4,
+      "medianAnnualSalaryUsd": 5850
+    },
+    {
+      "label": "Product",
+      "count": 1,
+      "medianAnnualSalaryUsd": 36000
+    }
+  ],
+  "salaryByCity": [
+    {
+      "label": "Bengaluru",
+      "count": 32,
+      "medianAnnualSalaryUsd": 17400
+    },
+    {
+      "label": "Hyderabad",
+      "count": 28,
+      "medianAnnualSalaryUsd": 15450
+    },
+    {
+      "label": "Pune",
+      "count": 23,
+      "medianAnnualSalaryUsd": 28200
+    },
+    {
+      "label": "Mumbai",
+      "count": 13,
+      "medianAnnualSalaryUsd": 30600
+    },
+    {
+      "label": "Bengaluru (Bangalore)",
+      "count": 13,
+      "medianAnnualSalaryUsd": 24000
+    },
+    {
+      "label": "Chennai",
+      "count": 11,
+      "medianAnnualSalaryUsd": 22800
+    },
+    {
+      "label": "Gurugram",
+      "count": 10,
+      "medianAnnualSalaryUsd": 36000
+    }
+  ],
+  "roleSkillDemand": [
+    {
+      "role": "admin",
+      "label": "Admin",
+      "skills": [
+        {
+          "label": "attention to detail",
+          "count": 13
+        },
+        {
+          "label": "performance tuning",
+          "count": 11
+        },
+        {
+          "label": "communication skills",
+          "count": 10
+        },
+        {
+          "label": "problemsolving",
+          "count": 10
+        },
+        {
+          "label": "sql",
+          "count": 10
+        },
+        {
+          "label": "data entry",
+          "count": 10
+        },
+        {
+          "label": "communication",
+          "count": 9
+        },
+        {
+          "label": "ms office",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "role": "construction",
+      "label": "Construction",
+      "skills": [
+        {
+          "label": "communication",
+          "count": 5
+        },
+        {
+          "label": "troubleshooting",
+          "count": 5
+        },
+        {
+          "label": "problemsolving",
+          "count": 5
+        },
+        {
+          "label": "electrical systems",
+          "count": 4
+        },
+        {
+          "label": "project management",
+          "count": 4
+        },
+        {
+          "label": "preventive maintenance",
+          "count": 4
+        },
+        {
+          "label": "maintenance",
+          "count": 3
+        },
+        {
+          "label": "innovation",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "role": "customer-service",
+      "label": "Customer Service",
+      "skills": [
+        {
+          "label": "customer service",
+          "count": 28
+        },
+        {
+          "label": "customer support",
+          "count": 27
+        },
+        {
+          "label": "communication skills",
+          "count": 26
+        },
+        {
+          "label": "problemsolving",
+          "count": 21
+        },
+        {
+          "label": "interpersonal skills",
+          "count": 15
+        },
+        {
+          "label": "communication",
+          "count": 15
+        },
+        {
+          "label": "verbal communication",
+          "count": 10
+        },
+        {
+          "label": "customer satisfaction",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "role": "data",
+      "label": "Data",
+      "skills": [
+        {
+          "label": "python",
+          "count": 579
+        },
+        {
+          "label": "sql",
+          "count": 445
+        },
+        {
+          "label": "machine learning",
+          "count": 256
+        },
+        {
+          "label": "aws",
+          "count": 154
+        },
+        {
+          "label": "power bi",
+          "count": 140
+        },
+        {
+          "label": "data science",
+          "count": 124
+        },
+        {
+          "label": "pytorch",
+          "count": 117
+        },
+        {
+          "label": "tableau",
+          "count": 114
+        }
+      ]
+    },
+    {
+      "role": "design",
+      "label": "Design",
+      "skills": [
+        {
+          "label": "figma",
+          "count": 43
+        },
+        {
+          "label": "python",
+          "count": 36
+        },
+        {
+          "label": "adobe photoshop",
+          "count": 30
+        },
+        {
+          "label": "communication skills",
+          "count": 29
+        },
+        {
+          "label": "autocad",
+          "count": 29
+        },
+        {
+          "label": "photoshop",
+          "count": 26
+        },
+        {
+          "label": "adobe illustrator",
+          "count": 25
+        },
+        {
+          "label": "graphic design",
+          "count": 24
+        }
+      ]
+    },
+    {
+      "role": "devops-cloud",
+      "label": "DevOps & cloud",
+      "skills": [
+        {
+          "label": "kubernetes",
+          "count": 174
+        },
+        {
+          "label": "aws",
+          "count": 143
+        },
+        {
+          "label": "python",
+          "count": 126
+        },
+        {
+          "label": "terraform",
+          "count": 119
+        },
+        {
+          "label": "docker",
+          "count": 106
+        },
+        {
+          "label": "devops",
+          "count": 100
+        },
+        {
+          "label": "azure",
+          "count": 93
+        },
+        {
+          "label": "grafana",
+          "count": 66
+        }
+      ]
+    },
+    {
+      "role": "education",
+      "label": "Education",
+      "skills": [
+        {
+          "label": "python",
+          "count": 6
+        },
+        {
+          "label": "communication skills",
+          "count": 5
+        },
+        {
+          "label": "project management",
+          "count": 5
+        },
+        {
+          "label": "analytical skills",
+          "count": 4
+        },
+        {
+          "label": "aws",
+          "count": 4
+        },
+        {
+          "label": "sql",
+          "count": 4
+        },
+        {
+          "label": "postgresql",
+          "count": 3
+        },
+        {
+          "label": "vendor management",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "role": "finance",
+      "label": "Finance",
+      "skills": [
+        {
+          "label": "analytical skills",
+          "count": 111
+        },
+        {
+          "label": "communication skills",
+          "count": 101
+        },
+        {
+          "label": "financial analysis",
+          "count": 82
+        },
+        {
+          "label": "financial reporting",
+          "count": 73
+        },
+        {
+          "label": "accounting",
+          "count": 65
+        },
+        {
+          "label": "compliance",
+          "count": 64
+        },
+        {
+          "label": "financial modeling",
+          "count": 53
+        },
+        {
+          "label": "excel",
+          "count": 51
+        }
+      ]
+    },
+    {
+      "role": "healthcare",
+      "label": "Healthcare",
+      "skills": [
+        {
+          "label": "medical coding",
+          "count": 9
+        },
+        {
+          "label": "communication",
+          "count": 9
+        },
+        {
+          "label": "stakeholder management",
+          "count": 8
+        },
+        {
+          "label": "analytical skills",
+          "count": 7
+        },
+        {
+          "label": "medical terminology",
+          "count": 6
+        },
+        {
+          "label": "negotiation",
+          "count": 6
+        },
+        {
+          "label": "communication skills",
+          "count": 6
+        },
+        {
+          "label": "cpt",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "role": "hr",
+      "label": "Hr",
+      "skills": [
+        {
+          "label": "recruitment",
+          "count": 37
+        },
+        {
+          "label": "communication skills",
+          "count": 27
+        },
+        {
+          "label": "talent acquisition",
+          "count": 24
+        },
+        {
+          "label": "communication",
+          "count": 21
+        },
+        {
+          "label": "interpersonal skills",
+          "count": 20
+        },
+        {
+          "label": "sourcing",
+          "count": 19
+        },
+        {
+          "label": "employee engagement",
+          "count": 18
+        },
+        {
+          "label": "employee relations",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "role": "it-support",
+      "label": "IT support",
+      "skills": [
+        {
+          "label": "technical support",
+          "count": 33
+        },
+        {
+          "label": "troubleshooting",
+          "count": 32
+        },
+        {
+          "label": "active directory",
+          "count": 19
+        },
+        {
+          "label": "networking",
+          "count": 19
+        },
+        {
+          "label": "dns",
+          "count": 17
+        },
+        {
+          "label": "network security",
+          "count": 17
+        },
+        {
+          "label": "dhcp",
+          "count": 16
+        },
+        {
+          "label": "cisco",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "role": "legal",
+      "label": "Legal",
+      "skills": [
+        {
+          "label": "communication skills",
+          "count": 16
+        },
+        {
+          "label": "compliance",
+          "count": 15
+        },
+        {
+          "label": "analytical skills",
+          "count": 13
+        },
+        {
+          "label": "risk management",
+          "count": 13
+        },
+        {
+          "label": "legal research",
+          "count": 11
+        },
+        {
+          "label": "regulatory compliance",
+          "count": 10
+        },
+        {
+          "label": "risk assessment",
+          "count": 9
+        },
+        {
+          "label": "interpersonal skills",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "role": "logistics",
+      "label": "Logistics",
+      "skills": [
+        {
+          "label": "inventory management",
+          "count": 18
+        },
+        {
+          "label": "supply chain management",
+          "count": 17
+        },
+        {
+          "label": "vendor management",
+          "count": 12
+        },
+        {
+          "label": "project management",
+          "count": 11
+        },
+        {
+          "label": "stakeholder management",
+          "count": 11
+        },
+        {
+          "label": "analytical skills",
+          "count": 10
+        },
+        {
+          "label": "procurement",
+          "count": 10
+        },
+        {
+          "label": "communication skills",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "role": "manufacturing",
+      "label": "Manufacturing",
+      "skills": [
+        {
+          "label": "communication skills",
+          "count": 10
+        },
+        {
+          "label": "problemsolving",
+          "count": 10
+        },
+        {
+          "label": "troubleshooting",
+          "count": 9
+        },
+        {
+          "label": "analytical skills",
+          "count": 7
+        },
+        {
+          "label": "root cause analysis",
+          "count": 6
+        },
+        {
+          "label": "lean manufacturing",
+          "count": 5
+        },
+        {
+          "label": "leadership",
+          "count": 5
+        },
+        {
+          "label": "preventive maintenance",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "role": "marketing",
+      "label": "Marketing",
+      "skills": [
+        {
+          "label": "digital marketing",
+          "count": 64
+        },
+        {
+          "label": "seo",
+          "count": 54
+        },
+        {
+          "label": "content creation",
+          "count": 45
+        },
+        {
+          "label": "social media management",
+          "count": 42
+        },
+        {
+          "label": "social media marketing",
+          "count": 35
+        },
+        {
+          "label": "marketing",
+          "count": 33
+        },
+        {
+          "label": "content strategy",
+          "count": 31
+        },
+        {
+          "label": "data analysis",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "role": "operations",
+      "label": "Operations",
+      "skills": [
+        {
+          "label": "communication skills",
+          "count": 15
+        },
+        {
+          "label": "analytical skills",
+          "count": 12
+        },
+        {
+          "label": "stakeholder management",
+          "count": 11
+        },
+        {
+          "label": "automation",
+          "count": 9
+        },
+        {
+          "label": "vendor management",
+          "count": 8
+        },
+        {
+          "label": "interpersonal skills",
+          "count": 7
+        },
+        {
+          "label": "problemsolving",
+          "count": 7
+        },
+        {
+          "label": "leadership",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "role": "product",
+      "label": "Product",
+      "skills": [
+        {
+          "label": "project management",
+          "count": 48
+        },
+        {
+          "label": "product management",
+          "count": 38
+        },
+        {
+          "label": "stakeholder management",
+          "count": 36
+        },
+        {
+          "label": "communication skills",
+          "count": 29
+        },
+        {
+          "label": "jira",
+          "count": 27
+        },
+        {
+          "label": "risk management",
+          "count": 22
+        },
+        {
+          "label": "communication",
+          "count": 15
+        },
+        {
+          "label": "problemsolving",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "role": "retail-hospitality",
+      "label": "Retail Hospitality",
+      "skills": [
+        {
+          "label": "inventory management",
+          "count": 13
+        },
+        {
+          "label": "customer service",
+          "count": 7
+        },
+        {
+          "label": "team management",
+          "count": 5
+        },
+        {
+          "label": "compliance",
+          "count": 4
+        },
+        {
+          "label": "retail operations",
+          "count": 3
+        },
+        {
+          "label": "retail management",
+          "count": 3
+        },
+        {
+          "label": "stakeholder management",
+          "count": 3
+        },
+        {
+          "label": "training",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "role": "sales",
+      "label": "Sales",
+      "skills": [
+        {
+          "label": "sales",
+          "count": 163
+        },
+        {
+          "label": "business development",
+          "count": 134
+        },
+        {
+          "label": "negotiation",
+          "count": 125
+        },
+        {
+          "label": "communication skills",
+          "count": 124
+        },
+        {
+          "label": "lead generation",
+          "count": 109
+        },
+        {
+          "label": "communication",
+          "count": 100
+        },
+        {
+          "label": "negotiation skills",
+          "count": 93
+        },
+        {
+          "label": "interpersonal skills",
+          "count": 68
+        }
+      ]
+    },
+    {
+      "role": "science-research",
+      "label": "Science Research",
+      "skills": [
+        {
+          "label": "python",
+          "count": 14
+        },
+        {
+          "label": "machine learning",
+          "count": 10
+        },
+        {
+          "label": "pytorch",
+          "count": 9
+        },
+        {
+          "label": "market research",
+          "count": 8
+        },
+        {
+          "label": "tensorflow",
+          "count": 8
+        },
+        {
+          "label": "deep learning",
+          "count": 5
+        },
+        {
+          "label": "analytical skills",
+          "count": 5
+        },
+        {
+          "label": "data analysis",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "role": "security",
+      "label": "Security",
+      "skills": [
+        {
+          "label": "cloud security",
+          "count": 19
+        },
+        {
+          "label": "python",
+          "count": 18
+        },
+        {
+          "label": "cyber security",
+          "count": 18
+        },
+        {
+          "label": "network security",
+          "count": 18
+        },
+        {
+          "label": "siem",
+          "count": 14
+        },
+        {
+          "label": "penetration testing",
+          "count": 14
+        },
+        {
+          "label": "risk management",
+          "count": 13
+        },
+        {
+          "label": "information security",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "role": "software-eng",
+      "label": "Software engineering",
+      "skills": [
+        {
+          "label": "javascript",
+          "count": 664
+        },
+        {
+          "label": "python",
+          "count": 624
+        },
+        {
+          "label": "java",
+          "count": 608
+        },
+        {
+          "label": "git",
+          "count": 437
+        },
+        {
+          "label": "aws",
+          "count": 423
+        },
+        {
+          "label": "sql",
+          "count": 397
+        },
+        {
+          "label": "typescript",
+          "count": 308
+        },
+        {
+          "label": "docker",
+          "count": 299
+        }
+      ]
+    }
+  ],
+  "recentPostings": [
+    {
+      "postedDate": "2026-06-30",
+      "title": "Medical Billing Service ERA Enrollment SME/TL - Work From Home",
+      "company": "ClinicMind",
+      "city": "Chandigarh",
+      "role": "healthcare",
+      "seniority": null,
+      "workMode": "remote",
+      "experienceYears": 5,
+      "annualSalaryUsd": null,
+      "skills": [
+        "medicare",
+        "medicaid",
+        "quality assurance"
+      ]
+    },
+    {
+      "postedDate": "2026-06-30",
+      "title": "HR MIS Reporting Analyst - Noida, India",
+      "company": "Flight Centre Travel Group",
+      "city": "Noida",
+      "role": "hr",
+      "seniority": null,
+      "workMode": null,
+      "experienceYears": 2,
+      "annualSalaryUsd": null,
+      "skills": [
+        "hr reporting",
+        "data analysis",
+        "excel"
+      ]
+    },
+    {
+      "postedDate": "2026-06-30",
+      "title": "DevOps/Cloud Engineer - CI/CD Pipeline",
+      "company": "Dataviv Technologies",
+      "city": "Gurugram",
+      "role": "devops-cloud",
+      "seniority": null,
+      "workMode": null,
+      "experienceYears": 3,
+      "annualSalaryUsd": null,
+      "skills": [
+        "docker",
+        "kubernetes",
+        "aws"
+      ]
+    },
+    {
+      "postedDate": "2026-06-30",
+      "title": "Opening For Insurance Advisor (Female Candidates Required)",
+      "company": "Gowealth Academy",
+      "city": "Chennai",
+      "role": null,
+      "seniority": null,
+      "workMode": null,
+      "experienceYears": null,
+      "annualSalaryUsd": null,
+      "skills": [
+        "relationship management",
+        "insurance sales",
+        "client outreach"
+      ]
+    },
+    {
+      "postedDate": "2026-06-30",
+      "title": "Senior Financial Analyst (SaaS)",
+      "company": "Circles",
+      "city": "Bengaluru",
+      "role": "finance",
+      "seniority": "senior",
+      "workMode": null,
+      "experienceYears": 4,
+      "annualSalaryUsd": null,
+      "skills": [
+        "financial modeling",
+        "powerpoint",
+        "variance analysis"
+      ]
+    },
+    {
+      "postedDate": "2026-06-30",
+      "title": "Production and Support Engineer",
+      "company": "Girnar Insurance Brokers",
+      "city": "Gurugram",
+      "role": "manufacturing",
+      "seniority": null,
+      "workMode": null,
+      "experienceYears": null,
+      "annualSalaryUsd": null,
+      "skills": [
+        "mysql",
+        "mongodb",
+        "api testing"
+      ]
+    },
+    {
+      "postedDate": "2026-06-30",
+      "title": "Oracle Siebel Functional Architect",
+      "company": "Johnson Controls Ltd",
+      "city": "Bengaluru",
+      "role": "design",
+      "seniority": "lead",
+      "workMode": null,
+      "experienceYears": 8,
+      "annualSalaryUsd": null,
+      "skills": [
+        "siebel crm",
+        "oracle",
+        "technical architecture"
+      ]
+    },
+    {
+      "postedDate": "2026-06-30",
+      "title": "Senior Staff Software Engineer (Site Reliability)",
+      "company": "slice",
+      "city": "Bengaluru",
+      "role": "devops-cloud",
+      "seniority": "lead",
+      "workMode": null,
+      "experienceYears": 10,
+      "annualSalaryUsd": null,
+      "skills": [
+        "test automation frameworks",
+        "go",
+        "iac"
+      ]
+    }
+  ],
+  "notes": {
+    "itScope": "Category is Software & IT, Data & AI, or Information Security; or role is software-eng, data, devops-cloud, it-support, or security.",
+    "salary": "Salary is annualized USD. Median includes values within source India bounds of USD 1,200–500,000; source annualization may still be inaccurate.",
+    "workMode": "Remote percentage uses all scoped postings. Unspecified work mode is counted separately, so the remote share is a lower bound.",
+    "entryOrIntern": "Entry/intern are source labels only, not a validated fresher classification.",
+    "monthly": "This company-based sample has uneven collection coverage over time; monthly counts are not hiring estimates."
+  }
+}
